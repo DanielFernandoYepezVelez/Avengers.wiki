@@ -1,3 +1,2 @@
 Welcome to the Avengers wiki!
-
-[Avengers Home](Avenger Home)
+[Avengers Home](Avengers Home)
